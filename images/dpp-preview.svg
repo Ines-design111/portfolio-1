@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
+  <defs>
+    <linearGradient id="bgDPP" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#EFEDE8"/>
+      <stop offset="100%" stop-color="#D8D4CE"/>
+    </linearGradient>
+    <filter id="phoneShadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="28" flood-color="#000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="460" fill="url(#bgDPP)"/>
+
+  <!-- Phone body -->
+  <rect x="296" y="44" width="208" height="370" rx="28" fill="#1A1A1A" filter="url(#phoneShadow)"/>
+
+  <!-- Screen -->
+  <rect x="306" y="72" width="188" height="316" rx="12" fill="#F5A623"/>
+
+  <!-- Screen content -->
+  <!-- Header bar -->
+  <rect x="306" y="72" width="188" height="40" rx="12" fill="#E6960E"/>
+  <rect x="306" y="96" width="188" height="16" fill="#E6960E"/>
+  <text x="400" y="93" font-family="Arial, sans-serif" font-size="9" font-weight="700"
+    fill="#1A1A1A" text-anchor="middle" letter-spacing="1">PRODUCT PASSPORT</text>
+
+  <!-- QR code area (simplified grid) -->
+  <rect x="326" y="124" width="148" height="148" rx="6" fill="#1A1A1A"/>
+  <rect x="330" y="128" width="140" height="140" rx="4" fill="#F5A623"/>
+
+  <!-- QR modules (simplified pattern) -->
+  <rect x="334" y="132" width="36" height="36" rx="2" fill="#1A1A1A"/>
+  <rect x="338" y="136" width="28" height="28" rx="1" fill="#F5A623"/>
+  <rect x="342" y="140" width="20" height="20" fill="#1A1A1A"/>
+
+  <rect x="398" y="132" width="36" height="36" rx="2" fill="#1A1A1A"/>
+  <rect x="402" y="136" width="28" height="28" rx="1" fill="#F5A623"/>
+  <rect x="406" y="140" width="20" height="20" fill="#1A1A1A"/>
+
+  <rect x="334" y="196" width="36" height="36" rx="2" fill="#1A1A1A"/>
+  <rect x="338" y="200" width="28" height="28" rx="1" fill="#F5A623"/>
+  <rect x="342" y="204" width="20" height="20" fill="#1A1A1A"/>
+
+  <!-- QR dots pattern (centre) -->
+  <rect x="378" y="160" width="8" height="8" fill="#1A1A1A"/>
+  <rect x="390" y="168" width="8" height="8" fill="#1A1A1A"/>
+  <rect x="378" y="176" width="8" height="8" fill="#1A1A1A"/>
+  <rect x="390" y="160" width="8" height="8" fill="#1A1A1A"/>
+  <rect x="378" y="184" width="8" height="8" fill="#1A1A1A"/>
+  <rect x="400" y="180" width="8" height="8" fill="#1A1A1A"/>
+
+  <!-- Bottom info area -->
+  <rect x="316" y="284" width="168" height="48" rx="6" fill="rgba(0,0,0,0.18)"/>
+  <text x="400" y="303" font-family="Arial, sans-serif" font-size="8" font-weight="700"
+    fill="white" text-anchor="middle">Cotton Blend Jacket — SKU 4821</text>
+  <text x="400" y="318" font-family="Arial, sans-serif" font-size="7"
+    fill="rgba(255,255,255,0.8)" text-anchor="middle">anna.jordan@gmail.com</text>
+
+  <!-- Action buttons -->
+  <rect x="316" y="342" width="78" height="30" rx="8" fill="rgba(255,255,255,0.25)"/>
+  <rect x="402" y="342" width="82" height="30" rx="8" fill="rgba(255,255,255,0.25)"/>
+  <text x="355" y="361" font-family="Arial, sans-serif" font-size="7"
+    fill="white" text-anchor="middle">Scan History</text>
+  <text x="443" y="361" font-family="Arial, sans-serif" font-size="7"
+    fill="white" text-anchor="middle">View Passport</text>
+
+  <!-- Home indicator -->
+  <rect x="366" y="396" width="68" height="5" rx="3" fill="rgba(255,255,255,0.4)"/>
+</svg>

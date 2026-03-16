@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Inès . Design</title>
+  <meta name="description" content="Inès — Junior UX/UI Designer crafting digital experiences that clarify complexity. Selected case studies and design work.">
+
+  <!-- OpenGraph — aperçu réseaux sociaux -->
+  <meta property="og:title" content="Inès. Design — UX/UI Portfolio">
+  <meta property="og:description" content="Junior UX/UI Designer crafting digital experiences that clarify complexity. Based in Liège.">
+  <meta property="og:image" content="images/og-image.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+
+  <!-- Google Fonts — Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Feuille de styles personnalisée -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR Bootstrap — collapse burger, sticky-top -->
+  <header>
+    <nav class="navbar navbar-expand-md sticky-top" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html" aria-label="Inès. Design — home">
+          Inès.<span class="brand-accent">&nbsp;Design</span>
+        </a>
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse" data-bs-target="#navbarMain"
+          aria-controls="navbarMain" aria-expanded="false"
+          aria-label="Toggle navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarMain">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">/WORK</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">/ABOUT</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">/CONTACT</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO — H1 + badge disponibilité + tagline -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-content">
+          <!-- Badge — @keyframes pulseDot (CSS), aria-live pour AT -->
+          <div class="available-badge" role="status" aria-live="polite">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Available for new projects</span>
+          </div>
+          <!-- H1 unique — 2 spans pour couleur duale via CSS -->
+          <h1 id="hero-heading" class="hero-heading">
+            <span class="hero-line-1">Designing systems</span>
+            <span class="hero-line-2">that clarify complexity.</span>
+          </h1>
+          <p class="hero-tagline">
+            Junior UX/UI Designer based in Liège — turning complex problems
+            into clear, intuitive digital experiences that people actually enjoy using.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES — grille Bootstrap asymétrique col-md-8 / col-md-4
+         Cartes = <button> natif → clic + Entrée + Espace sans JS
+         data-bs-toggle="modal" ouvert par Bootstrap JS                   -->
+    <section class="case-studies-section" aria-labelledby="work-heading">
+      <div class="container">
+
+        <div class="section-header row align-items-end">
+          <div class="col-12 col-md-7">
+            <span class="section-label">Selected</span>
+            <h2 id="work-heading" class="section-title">Case Studies</h2>
+            <p class="section-subtitle">
+              A collection of concept projects focused on utility, design systems and user research.
+            </p>
+          </div>
+          <div class="col-12 col-md-5 text-md-end mt-2 mt-md-0">
+            <span class="section-count">02 Projects</span>
+          </div>
+        </div>
+
+        <div class="row g-4">
+
+          <!-- Carte 1 : Digital Product Passeport (grande) -->
+          <div class="col-12 col-md-8">
+            <button type="button" class="project-card"
+              aria-labelledby="card-title-dpp"
+              aria-haspopup="dialog"
+              data-bs-toggle="modal"
+              data-bs-target="#modalDPP">
+              <div class="project-card__header">
+                <div class="project-card__meta">
+                  <span class="project-label">UX/UI Designer</span>
+                  <span class="project-separator" aria-hidden="true">·</span>
+                  <span class="project-year">2026</span>
+                </div>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-card__body">
+                <h3 id="card-title-dpp" class="project-title">Digital Product Passeport</h3>
+                <p class="project-description">
+                  Conceptual web app transforming supply chain data into a clear,
+                  engaging and consumer-friendly experience.
+                </p>
+                <p class="project-outcome">
+                  Translated complex supply-chain data into a visual, story-driven mobile experience.
+                </p>
+              </div>
+              <div class="project-card__footer">
+                <ul class="project-tags" aria-label="Skills used on this project">
+                  <li class="tag">UX Research</li>
+                  <li class="tag">UI Design</li>
+                  <li class="tag">Data Visualization</li>
+                </ul>
+              </div>
+            </button>
+          </div>
+
+          <!-- Carte 2 : MindWaves (petite) -->
+          <div class="col-12 col-md-4">
+            <button type="button" class="project-card"
+              aria-labelledby="card-title-mw"
+              aria-haspopup="dialog"
+              data-bs-toggle="modal"
+              data-bs-target="#modalMindWaves">
+              <div class="project-card__header">
+                <div class="project-card__meta">
+                  <span class="project-label">UX/UI Designer</span>
+                  <span class="project-separator" aria-hidden="true">·</span>
+                  <span class="project-year">2025</span>
+                </div>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-card__body">
+                <h3 id="card-title-mw" class="project-title">MindWaves</h3>
+                <p class="project-description">
+                  Mobile meditation app for helping users slow down, breathe and
+                  build a small daily routine for mental clarity.
+                </p>
+                <p class="project-outcome">
+                  Built a distraction-free app that makes daily mindfulness simple.
+                </p>
+              </div>
+              <div class="project-card__footer">
+                <ul class="project-tags" aria-label="Skills used on this project">
+                  <li class="tag">Mobile Design</li>
+                  <li class="tag">Prototyping</li>
+                  <li class="tag">User Testing</li>
+                </ul>
+              </div>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER — identique sur les 3 pages (cohérence Nielsen #4) -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-name">Inès. Design</span>
+        <div class="footer-links">
+          <a href="about.html" class="footer-link">About</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+        <span class="footer-status">
+          <span class="badge-dot badge-dot--sm" aria-hidden="true"></span>
+          Available for work
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Retour en haut — toujours visible sans JS -->
+  <a href="#" class="back-to-top visible" aria-label="Back to top of page">↑</a>
+
+  <!-- MODAL 1 — Digital Product Passport (Bootstrap, sans JS custom)
+       Focus trap + Échap + backdrop gérés par Bootstrap JS             -->
+  <div class="modal fade" id="modalDPP" tabindex="-1"
+       aria-labelledby="modalDPPTitle" aria-hidden="true" role="dialog">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span class="modal-meta-tag">UX/UI Designer &nbsp;·&nbsp; 2026</span>
+            <h2 class="modal-title-text" id="modalDPPTitle">Digital Product Passeport</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"
+                  aria-label="Close Digital Product Passeport modal"></button>
+        </div>
+        <div class="modal-body">
+          <figure class="modal-project-figure">
+            <img src="images/dpp-preview.svg"
+                 alt="Digital Product Passeport — maquette mobile, interface scan QR"
+                 class="modal-project-img">
+          </figure>
+          <div class="modal-section">
+            <span class="modal-section-label">Context</span>
+            <p>
+              By 2026–2027, the European Union will require fashion brands to implement a
+              Digital Product Passport to ensure transparency and traceability across the
+              textile supply chain. While brands must provide detailed data, consumers often
+              struggle to understand technical metrics such as CO₂ emissions, factory
+              locations or certifications.
+            </p>
+          </div>
+          <div class="modal-section">
+            <span class="modal-section-label">UX Thinking</span>
+            <p>
+              I focused on narrowing the gap between regulatory data and consumer
+              understanding. Instead of presenting information as raw tables or technical
+              reports, the hypothesis was that transparency should feel intuitive, engaging
+              and human. Data needed to be experienced as a visual narrative rather than
+              an obligation.
+            </p>
+          </div>
+          <div class="modal-section">
+            <span class="modal-section-label">Design Decisions</span>
+            <p>
+              I designed a mobile-first web app accessible via QR code or e-commerce links,
+              eliminating the need for downloads. The information architecture follows a
+              three-layer approach: a quick-glance impact score with blockchain verification,
+              a scroll-based visual journey mapping the product's lifecycle and a utility
+              layer focused on care, resale + recycling. Visual cues, minimal icons and
+              progressive disclosure were used to keep the experience lightweight and readable.
+            </p>
+          </div>
+          <div class="modal-section">
+            <span class="modal-section-label">Outcome</span>
+            <p class="modal-outcome">
+              The concept design demonstrates how regulatory transparency can become
+              a brand asset rather than a constraint. By reducing customer confusion,
+              supporting post-purchase engagement and enabling circular actions such as
+              resale &amp; repair, the experience strengthens trust, loyalty and
+              long-term brand value.
+            </p>
+          </div>
+          <ul class="project-tags mt-4" aria-label="Skills used">
+            <li class="tag">UX Research</li>
+            <li class="tag">UI Design</li>
+            <li class="tag">Data Visualization</li>
+            <li class="tag">Figma</li>
+            <li class="tag">Prototyping</li>
+          </ul>
+        </div>
+        <div class="modal-footer justify-content-start">
+          <button type="button" class="btn-modal-close" data-bs-dismiss="modal">
+            ← Back to work
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2 — MindWaves -->
+  <div class="modal fade" id="modalMindWaves" tabindex="-1"
+       aria-labelledby="modalMindWavesTitle" aria-hidden="true" role="dialog">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span class="modal-meta-tag">UX/UI Designer &nbsp;·&nbsp; 2025</span>
+            <h2 class="modal-title-text" id="modalMindWavesTitle">MindWaves</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"
+                  aria-label="Close MindWaves modal"></button>
+        </div>
+        <div class="modal-body">
+          <figure class="modal-project-figure">
+            <img src="images/mindwaves-preview.svg"
+                 alt="MindWaves — icône application, fleur de lotus sur fond dégradé"
+                 class="modal-project-img">
+          </figure>
+          <div class="modal-section">
+            <span class="modal-section-label">Context</span>
+            <p>
+              Many meditation apps are overloaded with content, notifications and complex
+              navigation. Users who just want a quick breathing exercise often feel
+              overwhelmed instead of relaxed.
+            </p>
+          </div>
+          <div class="modal-section">
+            <span class="modal-section-label">UX Thinking</span>
+            <p>
+              The core challenge was designing an experience that users would actually open
+              daily — not just once. I prioritised radical simplicity: one action per screen,
+              no gamification, no streaks. The app needed to feel like a pause, not a task.
+            </p>
+          </div>
+          <div class="modal-section">
+            <span class="modal-section-label">Design Decisions</span>
+            <p>
+              I designed a distraction-free interface using muted tones, generous whitespace,
+              and subtle motion. Navigation was reduced to three core modes: Breathe, Reflect,
+              and Rest. Each session is accessible in under two taps. Typography and contrast
+              were calibrated to WCAG 2.1 AA to ensure the app is usable in low-light conditions.
+            </p>
+          </div>
+          <div class="modal-section">
+            <span class="modal-section-label">Outcome</span>
+            <p class="modal-outcome">
+              Built a distraction-free app that makes daily mindfulness simple.
+            </p>
+          </div>
+          <ul class="project-tags mt-4" aria-label="Skills used">
+            <li class="tag">Mobile Design</li>
+            <li class="tag">Prototyping</li>
+            <li class="tag">User Testing</li>
+            <li class="tag">Figma</li>
+          </ul>
+        </div>
+        <div class="modal-footer justify-content-start">
+          <button type="button" class="btn-modal-close" data-bs-dismiss="modal">
+            ← Back to work
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS (CDN) — Navbar, Modal -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jzmrALDLnThEj1p6NQFIaqm8DsJm" crossorigin="anonymous"></script>
+
+</body>
+</html>

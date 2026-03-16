@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Inès. Design</title>
+  <meta name="description" content="About Inès. Design — Junior UX/UI Designer. Background, experience, and design principles. Based in Belgium, available for new projects.">
+
+  <!-- Google Fonts — Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Feuille de styles personnalisée -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR Bootstrap — collapse burger, sticky-top -->
+  <header>
+    <nav class="navbar navbar-expand-md sticky-top" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html" aria-label="Inès. Design — home">
+          Inès.<span class="brand-accent">&nbsp;Design</span>
+        </a>
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse" data-bs-target="#navbarMain"
+          aria-controls="navbarMain" aria-expanded="false"
+          aria-label="Toggle navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarMain">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">/WORK</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="about.html">/ABOUT</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">/CONTACT</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ABOUT HERO — H1 + photo (exigence "au moins une image") + badge -->
+    <section class="about-hero" aria-labelledby="about-heading">
+      <div class="container">
+        <h1 id="about-heading" class="hero-heading">
+          <span class="hero-line-1">About</span>
+          <span class="hero-line-2">Me.</span>
+        </h1>
+        <hr>
+        <!-- Grille Bootstrap : col-lg-6 / col-lg-6 -->
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-6">
+            <p class="about-bio">
+              I am a Junior UX/UI designer crafting intuitive digital experiences.
+              Exploring how design connects human behavior with business insight.
+            </p>
+            <div class="available-badge mt-4" role="status" aria-live="polite">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span>Open to new opportunities</span>
+            </div>
+          </div>
+          <!-- Photo  -->
+          <div class="col-12 col-lg-6">
+            <figure class="about-photo-figure">
+              <img src="images/ines.jpg"
+                   alt="Inès - Junior UX/UI Designer based in Belgium"
+                   class="about-photo">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPÉRIENCE — layout édit label gauche / entrées droite -->
+    <section class="experience-section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-3 mb-4 mb-md-0">
+            <span class="section-label" id="experience-heading">Experience</span>
+          </div>
+          <div class="col-12 col-md-9">
+            <article class="experience-entry">
+              <div class="experience-entry__header">
+                <div>
+                  <h2>Junior UX/UI Designer</h2>
+                  <span class="experience-company">Toyota Europe</span>
+                </div>
+                <span class="experience-dates">2026 — Present</span>
+              </div>
+            </article>
+            <article class="experience-entry">
+              <div class="experience-entry__header">
+                <div>
+                  <h2>Junior Digital Marketing &amp; E-commerce Specialist</h2>
+                  <span class="experience-company">Freelance</span>
+                </div>
+                <span class="experience-dates">2023 — 2025</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE — grille Bootstrap col-12 col-md-6 col-lg-4 (exigence brief) -->
+    <section class="expertise-section" aria-labelledby="expertise-heading">
+      <div class="container">
+        <div class="section-header row align-items-end">
+          <div class="col-12">
+            <span class="section-label">What I do</span>
+            <h2 id="expertise-heading" class="section-title">Expertise</h2>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="expertise-card">
+              <span class="expertise-icon" aria-hidden="true">◎</span>
+              <h3>UX Research</h3>
+              <p>
+                User interviews, contextual inquiry, usability testing, affinity
+                mapping, and synthesis into actionable insights. I design for real
+                people, not imaginary personas.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="expertise-card">
+              <span class="expertise-icon" aria-hidden="true">▣</span>
+              <h3>UI Design</h3>
+              <p>
+                High-fidelity interface design with a focus on visual hierarchy,
+                typography, and accessible colour systems. Every detail serves
+                communication, not decoration.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="expertise-card">
+              <span class="expertise-icon" aria-hidden="true">⬡</span>
+              <h3>Design Systems</h3>
+              <p>
+                Building and maintaining scalable component libraries in Figma.
+                Documenting usage guidelines so teams ship consistent, accessible
+                products at speed.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRINCIPES — <strong> -->
+    <section class="principles-section" aria-labelledby="principles-heading">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-3 mb-4 mb-md-0">
+            <span class="section-label" id="principles-heading">Principles</span>
+          </div>
+          <div class="col-12 col-md-9">
+            <div class="principle-item">
+              <p class="principle-inline">
+                <strong class="principle-term-inline">Clarity over cleverness</strong>
+                Accessibility and ease of use should never be sacrificed for a flashy interaction.
+              </p>
+            </div>
+            <div class="principle-item">
+              <p class="principle-inline">
+                <strong class="principle-term-inline">Systematic thinking</strong>
+                Design doesn't happen in a vacuum. I create thoughtful digital experiences
+                and explore scalable design systems as they evolve with the product.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER — identique sur les 3 pages -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-name">Inès. Design</span>
+        <div class="footer-links">
+          <a href="index.html" class="footer-link">Work</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+        <span class="footer-status">
+          <span class="badge-dot badge-dot--sm" aria-hidden="true"></span>
+          Available for work
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top visible" aria-label="Back to top of page">↑</a>
+
+  <!-- Bootstrap 5 JS (CDN) — Navbar collapse -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jzmrALDLnThEj1p6NQFIaqm8DsJm" crossorigin="anonymous"></script>
+
+</body>
+</html>
