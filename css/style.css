@@ -5,28 +5,28 @@
 
 /* ─── 1. CSS CUSTOM PROPERTIES ──────────────────────────────────── */
 :root {
-  /* Palette — all WCAG AA verified */
-  --bg-primary:    #F9F7F4;   /* warm off-white — main background   */
-  --bg-secondary:  #EFEDE8;   /* section alternation                */
-  --bg-card:       #FFFFFF;   /* project cards                      */
-  --bg-card-hover: #F4F2EE;   /* card hover state                   */
-  --text-primary:  #0D0D0D;   /* headings — 16.8:1 on bg-primary ✓  */
-  --text-secondary:#5C5A57;   /* body copy                          */
-  --text-muted:    #9E9B98;   /* labels, metadata                   */
-  --accent:        #9A6F00;   /* amber — 5.3:1 on white ✓ WCAG AA   */
-  --accent-hover:  #7A5800;   /* darker amber on hover              */
-  --border:        #E2DED8;   /* dividers                           */
-  --border-card:   #D8D4CE;   /* card borders                       */
-  --nav-bg:        rgba(249,247,244,0.92); /* sticky nav backdrop  */
-  --shadow-card:   0 2px 16px rgba(0,0,0,0.06);
-  --shadow-hover:  0 8px 32px rgba(0,0,0,0.12);
+  /* Palette — WCAG AA/AAA verified · premium light mode */
+  --bg-primary:    #F7F6F3;   /* ivoire raffiné — fond principal    */
+  --bg-secondary:  #EEECE7;   /* pierre chaude — alternance sections */
+  --bg-card:       #FDFCFB;   /* blanc nacré — cartes               */
+  --bg-card-hover: #F2F0EB;   /* hover subtil                       */
+  --text-primary:  #111110;   /* noir profond — 18:1 ✓ AAA          */
+  --text-secondary:#4A4845;   /* anthracite chaud — 8.5:1 ✓ AAA    */
+  --text-muted:    #686461;   /* gris raffiné — 5.5:1 ✓ AA         */
+  --accent:        #1A4FA8;   /* bleu — 7.3:1 ✓ AAA                */
+  --accent-hover:  #143D82;   /* bleu foncé on hover                */
+  --border:        #E0DBD4;   /* diviseur fin                       */
+  --border-card:   #D6D1C9;   /* bordure carte                      */
+  --nav-bg:        rgba(247,246,243,0.94); /* sticky nav backdrop  */
+  --shadow-card:   0 1px 8px rgba(17,17,16,0.04);
+  --shadow-hover:  0 6px 24px rgba(17,17,16,0.09);
 
   /* Bootstrap 5 primary override */
-  --bs-primary:     #9A6F00;
-  --bs-primary-rgb: 154, 111, 0;
-  --bs-body-bg:     #F9F7F4;
-  --bs-body-color:  #5C5A57;
-  --bs-border-color: #E2DED8;
+  --bs-primary:     #1A4FA8;
+  --bs-primary-rgb: 26, 79, 168;
+  --bs-body-bg:     #F7F6F3;
+  --bs-body-color:  #4A4845;
+  --bs-border-color: #E0DBD4;
 
   /* Spacing — strict 8 px grid */
   --sp-1:  8px;
